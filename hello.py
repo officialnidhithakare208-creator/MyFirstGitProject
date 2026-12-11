@@ -1,0 +1,1 @@
+print("Hello git and github, this is my first project<3")
